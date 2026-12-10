@@ -13,6 +13,7 @@ reservations = []
 
 def show_menu():
     print("\n--- МЕНЮ РЕСТОРАНА ---")
+    print("Добро пожаловать в наш ресторан!")
     for dish in menu:
         dish.display()
 
