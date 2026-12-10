@@ -34,6 +34,7 @@ def add_order():
         orders.append(order)
 
         print("Заказ успешно добавлен!")
+        print("Спасибо за заказ! Приятного аппетита!")
 
     except ValueError:
         print("Введите корректный номер!")
